@@ -11,7 +11,7 @@ A Joule Studio prototype for structured intake of business data requests. It cla
 
 ## Scope and limitations
 
-This repository contains selected files from the Joule Studio ZIP export, plus a project evidence note. The complete original ZIP is retained locally by the author. SAP-generated scaffolding and prebuilt tests were excluded from this public evidence repository. The selected files are a design and test record, not a standalone deployable package.
+This repository contains selected files from the Joule Studio ZIP export, plus a project evidence note. The complete original ZIP is retained locally by the author. The selected `agent.py` includes Joule Studio-generated framework code alongside the project prompt; other SAP-generated scaffolding and prebuilt tests were excluded from this public evidence repository. The selected files are a design and test record, not a standalone deployable package.
 
 All case inputs are synthetic. Preview used mock data. There is no verified live ERP connector, production deployment, measured cycle-time improvement, or autonomous ERP transaction execution. Deployment in the restricted SAP Learning practice tenant failed with `TENANT_FAILED`; deployment is not needed to inspect or test this prototype in Preview.
 
