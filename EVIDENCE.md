@@ -27,7 +27,7 @@ The three cases above surfaced all six deliberately omitted or ambiguous fields 
 
 ## Automated tests and deployment
 
-Joule Studio's final `test_report.json` showed **158 total, 158 passed, 0 failed**, with **72% overall coverage**. Automated tests and mock Preview do not establish deployed runtime behavior.
+Joule Studio's final `test_report.json` showed **158 total, 158 passed, 0 failed**. A separate `coverage.json` in the original local export showed **72% overall coverage**. Automated tests and mock Preview do not establish deployed runtime behavior.
 
 Deployment snapshot `1.0.0+snapshot.1` ended **Failed**. The UI reported `TENANT_FAILED`, “Integration failed. See the status details for the cause,” and no deployment log lines. The cause was not exposed in the learner UI. No second deployment was started. SAP Learning support received the terminal error report. The C_JSD practice instructions explicitly state that deployment is not required and may fail because of restricted permissions.
 
@@ -36,3 +36,4 @@ Deployment snapshot `1.0.0+snapshot.1` ended **Failed**. The UI reported `TENANT
 > Built and tested a Joule Studio AI agent prototype that classifies synthetic business-data requests, identifies missing requirements, and prepares read-only analysis handoffs for human review; verified 158 automated tests and Finance, Procurement, and cross-domain mock Preview scenarios.
 
 Use **prototype / mock Preview** when describing this work. Do not claim live SAP connectivity, production deployment, measured time savings, or autonomous ERP execution.
+
