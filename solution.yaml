@@ -1,0 +1,10 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: data-request-intake-c890d
+  version: 1.0.0
+  description: AI agent for structured intake, classification, and analysis-readiness assessment of synthetic business data requests
+
+assets:
+  - ref: ./assets/data-request-intake-agent/asset.yaml

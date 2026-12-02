@@ -1,0 +1,128 @@
+# Business Data Request — Structured Handoff Document
+
+> This document is a DRAFT prepared by the Business Data Request Intake Agent.
+> It requires human reviewer sign-off before any action is taken.
+> All data referenced in this document is synthetic unless explicitly stated otherwise.
+
+---
+
+## 1. Request Classification
+
+| Attribute | Value |
+|---|---|
+| Domain | [Finance / Procurement / Operations / cross-domain] |
+| Request Type | [KPI report / operational metric / ad-hoc] |
+| Classification Confidence | [High / Medium / Low — state if a clarifying question was needed] |
+
+---
+
+## 2. Completeness Result
+
+| Required Field | Status | Value Provided |
+|---|---|---|
+| business_objective | [present / missing / ambiguous / open_item] | [Value or "—"] |
+| kpi | [present / missing / ambiguous / open_item] | [Value or "—"] |
+| time_period | [present / missing / ambiguous / open_item] | [Value or "—"] |
+| expected_output | [present / missing / ambiguous / open_item] | [Value or "—"] |
+| filters (or data_sources) | [present / missing / ambiguous / open_item] | [Value or "—"] |
+
+---
+
+## 3. Open Items
+
+[List any fields that remain unresolved after follow-up, with a note on why they are open.
+If all fields are resolved, write: "None — all required fields are present."]
+
+| Field | Reason Open |
+|---|---|
+| [field name] | [Brief explanation] |
+
+---
+
+## 4. Data Requirements
+
+**Required Data Entities:**
+- [Entity 1 — e.g. GL postings table]
+- [Entity 2 — e.g. cost centre master data]
+
+**KPI Definition:**
+- Name: [KPI name]
+- Formula: [How the KPI is calculated, e.g. "Gross Margin % = (Revenue − COGS) / Revenue × 100"]
+
+**Time Period:**
+- Start: [date or named period start]
+- End: [date or named period end]
+
+**Dimensional Filters:**
+- [Filter 1 — e.g. Cost Centre: CC-1001 to CC-1099]
+- [Filter 2 — e.g. Company Code: 1000]
+
+**Data Sources:**
+- [Source 1 — e.g. Finance domain / S/4HANA FI module (availability unconfirmed in this tenant)]
+
+---
+
+## 5. Analysis Logic Outline
+
+> Read-only analysis approach. No write operations on source data are permitted at any step.
+
+1. **Data Retrieval:** [Describe which entities to query and which filters to apply]
+2. **Aggregation / Calculation:** [Describe how to compute the KPI from the retrieved data]
+3. **Comparison / Ranking:** [If applicable — describe any benchmarks, rankings, or period-over-period comparisons]
+4. **Output Formatting:** [Describe how to present the result per the requester's expected_output field]
+
+---
+
+> **This analysis logic is read-only. No write operations on source data are permitted.**
+
+---
+
+## 6. Flagged Gaps
+
+[List all data-quality concerns and evidence gaps identified during intake.
+If none, write: "No gaps identified."
+
+Temporal availability note: any statement about whether a reporting period is historical or future MUST cite the result of get_current_datetime tool call. If the tool was not called, label temporal assessments as [assumption — current date unverified].]
+
+| Label | Description | Risk |
+|---|---|---|
+| [data_quality] / [evidence_gap] / [synthetic_example] | [What was flagged] | [Why this matters for analysis reliability] |
+
+---
+
+## 7. Evidence Separation
+
+**Requester-Provided Facts (unverified — requester assertions only, not independently confirmed):**
+- [List values explicitly stated by the requester: dates, figures, KPI names, filter identifiers. These are taken as given for intake purposes but have not been verified against any source system.]
+
+**Agent Assumptions:**
+- [List inferences the agent made that the requester did not explicitly state, e.g. interpreting "breakdown" as a table, inferring a fiscal year from a quarter label. Every assumption must be listed — none may be silently embedded in the draft.]
+
+**Synthetic Examples:**
+- [List any data points, figures, or scenarios that are illustrative and not from a confirmed real data source. This includes any values the requester explicitly flagged as hypothetical or assumed.]
+
+---
+
+## 8. Reviewer Sign-off
+
+> This document requires human review before any downstream action is taken.
+> The reviewer should verify: (a) classification is correct, (b) all required fields are present or open items are acceptable, (c) data requirements are actionable, (d) flagged gaps are understood and accepted.
+
+| Item | Reviewer Action |
+|---|---|
+| Classification confirmed | [ ] Yes [ ] No — [correction if needed] |
+| Completeness acceptable | [ ] Yes [ ] No — [fields to revisit] |
+| Data requirements actionable | [ ] Yes [ ] No — [issues noted] |
+| Gaps acknowledged | [ ] Yes [ ] No — [escalation needed] |
+| Approved to proceed | [ ] Yes [ ] No |
+
+**Reviewer:** ___________________________
+**Date:** ___________________________
+**Notes:** ___________________________
+
+---
+
+*Document footer:*
+Elapsed: [measured integer seconds, or "not measured in this preview"] | Pilot target: < 300 seconds | Generated by: Business Data Request Intake Agent (Practice Tenant — Synthetic Data Only)
+
+> Footer rule: report a measured integer only if the instrumentation layer supplied a confirmed start-to-end value. If no such value is available, write "not measured in this preview". Never use "~", "approximately", or "(estimated)".
